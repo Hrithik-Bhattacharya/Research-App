@@ -3,7 +3,10 @@
 A comprehensive research dataset, interactive HTML case study dashboard, multi-pass agent verification engine, and strategic intelligence report analyzing **100 software applications** for agentic integration into [Composio](https://composio.dev/).
 
 ---
+🌐 Live Deployment
+The project is also deployed via Vercel for instant access:
 
+👉 Research-App Deployment ()
 ## 🌟 Executive Summary & Strategic Takeaways
 
 This project conducts a systematic evaluation of 100 top software platforms across **10 key market categories** (CRM, Helpdesk, Messaging, Marketing/Email, Ecommerce, Data/SEO, Developer Platforms, Productivity, Finance, and AI/Media).
