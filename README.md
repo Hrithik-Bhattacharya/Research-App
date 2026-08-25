@@ -6,7 +6,7 @@ A comprehensive research dataset, interactive HTML case study dashboard, multi-p
 🌐 Live Deployment
 The project is also deployed via Vercel for instant access:
 
-👉 Research-App Deployment ()
+👉 Research-App Deployment (https://research-app-blue.vercel.app/)
 ## 🌟 Executive Summary & Strategic Takeaways
 
 This project conducts a systematic evaluation of 100 top software platforms across **10 key market categories** (CRM, Helpdesk, Messaging, Marketing/Email, Ecommerce, Data/SEO, Developer Platforms, Productivity, Finance, and AI/Media).
