@@ -26,7 +26,6 @@ This project conducts a systematic evaluation of 100 top software platforms acro
 ├── knowledge_base.json     # Standardized 100-app structured JSON knowledge base
 ├── apps_knowledge_base.json# Alias schema matching assignment specifications
 ├── agent_pipeline.py       # 3-pass Python agent research and verification pipeline
-├── Instruction.md          # Original assignment system prompt and workflow phases
 └── README.md               # Project documentation, execution guide, and insights
 ```
 
@@ -38,11 +37,11 @@ No complex setup is required. The project requires Python 3.8+ and standard web 
 
 ### 1. Clone or Download Repository
 ```bash
-git clone https://github.com/composio-hq/composio-100-app-research.git
-cd composio-100-app-research
+git clone https://github.com/Hrithik-Bhattacharya/Research-App.git
 ```
 
 ### 2. View the Interactive HTML Dashboard (`index.html`)
+## This is the output for the current set of research apps
 Simply double-click or open `index.html` in any browser:
 ```bash
 # On Windows
@@ -66,7 +65,8 @@ The pipeline demonstrates a 3-pass multi-agent research architecture:
 3. **Pass 3: Human-in-the-Loop Audit:** Validates edge cases and logs explicit corrections in the error matrix (Target Accuracy: 98%+).
 
 ### Command Usage:
-
+### API key usage:
+1. Set your GEMINI_API_KEY and COMPOSIO_API_KEY by creating API KEYS from the respective websites and update them in agent_pipeline.py (or create env variables and set them).
 #### Research Any New App via Gemini RAG Engine & Update Knowledgebase
 ```bash
 # Research a new app (e.g. Resend, Linear, Datadog) using Gemini RAG + Composio SDK
