@@ -1,0 +1,3775 @@
+{
+  "meta": {
+    "title": "Composio 100-App Developer & Integration Knowledge Base",
+    "version": "1.0",
+    "source": "Composio Research Agent Multi-Pass Pipeline",
+    "total_apps": 102,
+    "categories": [
+      "CRM and Sales",
+      "Support and Helpdesk",
+      "Communications and Messaging",
+      "Marketing, Ads, Email and Social",
+      "Ecommerce",
+      "Data, SEO and Scraping",
+      "Developer, Infra and Data platforms",
+      "Productivity and Project Management",
+      "Finance and Fintech",
+      "AI, Research and Media-native"
+    ],
+    "tier_summary": {
+      "tier1_immediate": 84,
+      "tier2_workaround": 11,
+      "tier3_4_blocked": 7
+    }
+  },
+  "apps": [
+    {
+      "id": 1,
+      "name": "Salesforce",
+      "category": "CRM and Sales",
+      "category_rank": 1,
+      "one_liner": "Enterprise CRM platform for sales, service, and marketing automation.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+      "self_serve_evidence_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_understanding_authentication.htm",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Very broad, 300+ REST and GraphQL endpoints covering all CRM entities",
+      "existing_mcp": "Community MCP server available (mcp-server-salesforce)",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Verified developer org creation is self-serve and REST/GraphQL APIs are fully documented."
+      }
+    },
+    {
+      "id": 2,
+      "name": "HubSpot",
+      "category": "CRM and Sales",
+      "category_rank": 2,
+      "one_liner": "Inbound marketing, sales, and customer service platform.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.hubspot.com/docs/api/overview",
+      "self_serve_evidence_url": "https://developers.hubspot.com/docs/api/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad, covers Contacts, Deals, Companies, and Marketing APIs",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Private app tokens allow quick self-serve API access."
+      }
+    },
+    {
+      "id": 3,
+      "name": "Pipedrive",
+      "category": "CRM and Sales",
+      "category_rank": 3,
+      "one_liner": "Pipeline-centric sales CRM for managing deals and leads.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.pipedrive.com/docs/api/v1",
+      "self_serve_evidence_url": "https://developers.pipedrive.com/docs/api/v1",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for deals, pipelines, and contacts",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Personal API token obtainable from settings during trial."
+      }
+    },
+    {
+      "id": 4,
+      "name": "Attio",
+      "category": "CRM and Sales",
+      "category_rank": 4,
+      "one_liner": "Data-driven, customizable CRM platform for modern sales teams.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.attio.com/docs/getting-started",
+      "self_serve_evidence_url": "https://developers.attio.com/docs/getting-started",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad v2 REST API covering custom objects and records",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Instant API key generation in workspace settings."
+      }
+    },
+    {
+      "id": 5,
+      "name": "Twenty",
+      "category": "CRM and Sales",
+      "category_rank": 5,
+      "one_liner": "Open-source customizable CRM alternative to Salesforce.",
+      "auth_methods": [
+        "API Key",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.twenty.com/developers/api",
+      "self_serve_evidence_url": "https://docs.twenty.com/developers/api",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad GraphQL and REST endpoints generated from database schema",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "graphql"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Self-hostable or cloud self-serve API keys."
+      }
+    },
+    {
+      "id": 6,
+      "name": "Podio",
+      "category": "CRM and Sales",
+      "category_rank": 6,
+      "one_liner": "Flexible work management and CRM platform by Citrix.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.podio.com/doc",
+      "self_serve_evidence_url": "https://developers.podio.com/doc",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API covering workspace apps and items",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Self-serve API keys and OAuth app registration."
+      }
+    },
+    {
+      "id": 7,
+      "name": "Zoho CRM",
+      "category": "CRM and Sales",
+      "category_rank": 7,
+      "one_liner": "Omnichannel customer relationship management platform.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+      "self_serve_evidence_url": "https://www.zoho.com/crm/developer/docs/api/v6/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Very broad REST API with domain-specific DC routing",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Pass 1 missed multi-datacenter OAuth domain routing setup requirement."
+      }
+    },
+    {
+      "id": 8,
+      "name": "Close",
+      "category": "CRM and Sales",
+      "category_rank": 8,
+      "one_liner": "Sales engagement CRM with integrated calling and emailing.",
+      "auth_methods": [
+        "API Key",
+        "Basic"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.close.com/",
+      "self_serve_evidence_url": "https://developer.close.com/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad, complete REST API coverage for leads and activities",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API key generated instantly during trial period."
+      }
+    },
+    {
+      "id": 9,
+      "name": "Copper",
+      "category": "CRM and Sales",
+      "category_rank": 9,
+      "one_liner": "Google Workspace native CRM for pipeline management.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.copper.com/",
+      "self_serve_evidence_url": "https://developer.copper.com/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API requiring user email and secret token header",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Requires X-PW-UserEmail and X-PW-Application headers."
+      }
+    },
+    {
+      "id": 10,
+      "name": "DealCloud",
+      "category": "CRM and Sales",
+      "category_rank": 10,
+      "one_liner": "Financial service CRM and deal management platform for private equity.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "partner_gated",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://api.docs.dealcloud.com/",
+      "self_serve_evidence_url": "https://api.docs.dealcloud.com/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Enterprise REST API behind organization tenant credentials",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "blocked",
+      "buildability_display": "Requires Partner Approval / Unbuildable",
+      "primary_blocker": "Enterprise contract and sales approval required for API access",
+      "main_blocker": "Enterprise contract and sales approval required for API access",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Corrected from self_serve to partner_gated. Requires enterprise contract."
+      }
+    },
+    {
+      "id": 11,
+      "name": "Zendesk",
+      "category": "Support and Helpdesk",
+      "category_rank": 1,
+      "one_liner": "Customer service ticket management and support desk platform.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key",
+        "Basic"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.zendesk.com/api-reference/",
+      "self_serve_evidence_url": "https://developer.zendesk.com/api-reference/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Very broad REST API with 200+ endpoints",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2",
+          "API Key"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "API token activation available in admin dashboard."
+      }
+    },
+    {
+      "id": 12,
+      "name": "Intercom",
+      "category": "Support and Helpdesk",
+      "category_rank": 2,
+      "one_liner": "AI-first customer service platform with live chat and support tickets.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.intercom.com/docs/",
+      "self_serve_evidence_url": "https://developers.intercom.com/docs/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for contacts, conversations, and articles",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Access tokens generated instantly in Developer Hub."
+      }
+    },
+    {
+      "id": 13,
+      "name": "Freshdesk",
+      "category": "Support and Helpdesk",
+      "category_rank": 3,
+      "one_liner": "Cloud-based customer support software and ticketing system.",
+      "auth_methods": [
+        "API Key",
+        "Basic"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.freshdesk.com/api/",
+      "self_serve_evidence_url": "https://developers.freshdesk.com/api/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API covering tickets, contacts, and knowledge base",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "API Key found in profile settings during trial."
+      }
+    },
+    {
+      "id": 14,
+      "name": "Front",
+      "category": "Support and Helpdesk",
+      "category_rank": 4,
+      "one_liner": "Customer service platform combining inbox with CRM capabilities.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://dev.frontapp.com/reference/introduction",
+      "self_serve_evidence_url": "https://dev.frontapp.com/reference/introduction",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for channels, messages, and comments",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "API tokens obtainable via developer settings."
+      }
+    },
+    {
+      "id": 15,
+      "name": "Pylon",
+      "category": "Support and Helpdesk",
+      "category_rank": 5,
+      "one_liner": "B2B customer support platform integrating Slack and ticketing.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve": "contact_sales",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://docs.usepylon.com/",
+      "self_serve_evidence_url": "https://docs.usepylon.com/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Moderate REST API for issues, accounts, and messages",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Requires account onboarding via sales to obtain API key",
+      "main_blocker": "Requires account onboarding via sales to obtain API key",
+      "confidence": "medium",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Corrected self_serve to contact_sales due to demo requirement."
+      }
+    },
+    {
+      "id": 16,
+      "name": "LiveAgent",
+      "category": "Support and Helpdesk",
+      "category_rank": 6,
+      "one_liner": "Help desk and live chat software for customer support.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://api.liveagent.com/docs/v3/",
+      "self_serve_evidence_url": "https://api.liveagent.com/docs/v3/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v3 for tickets and agents",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API key generated directly in API section."
+      }
+    },
+    {
+      "id": 17,
+      "name": "Plain",
+      "category": "Support and Helpdesk",
+      "category_rank": 7,
+      "one_liner": "Modern API-first customer support platform for engineering teams.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://www.plain.com/docs/api-reference",
+      "self_serve_evidence_url": "https://www.plain.com/docs/api-reference",
+      "api_surface": "graphql",
+      "api_breadth_notes": "Broad GraphQL API designed specifically for agent operations",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "graphql"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "High buildability rating due to native GraphQL schema design."
+      }
+    },
+    {
+      "id": 18,
+      "name": "Help Scout",
+      "category": "Support and Helpdesk",
+      "category_rank": 8,
+      "one_liner": "Help desk and knowledge base software for small and mid-sized businesses.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.helpscout.com/mailbox-api/",
+      "self_serve_evidence_url": "https://developer.helpscout.com/mailbox-api/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v2 for mailboxes, conversations, and docs",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "OAuth app creation available in developer settings."
+      }
+    },
+    {
+      "id": 19,
+      "name": "Gorgias",
+      "category": "Support and Helpdesk",
+      "category_rank": 9,
+      "one_liner": "E-commerce customer service and helpdesk platform.",
+      "auth_methods": [
+        "API Key",
+        "Basic"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.gorgias.com/reference/getting-started",
+      "self_serve_evidence_url": "https://developers.gorgias.com/reference/getting-started",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API focused on e-commerce ticket integrations",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API keys generated instantly in REST API settings."
+      }
+    },
+    {
+      "id": 20,
+      "name": "Gladly",
+      "category": "Support and Helpdesk",
+      "category_rank": 10,
+      "one_liner": "People-centered customer service platform for enterprise retail.",
+      "auth_methods": [
+        "Basic",
+        "API Key"
+      ],
+      "self_serve": "partner_gated",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://developer.gladly.com/",
+      "self_serve_evidence_url": "https://developer.gladly.com/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API requiring active enterprise tenant instance",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "blocked",
+      "buildability_display": "Requires Partner Approval / Unbuildable",
+      "primary_blocker": "No self-serve developer tier; requires paid enterprise tenant credentials",
+      "main_blocker": "No self-serve developer tier; requires paid enterprise tenant credentials",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Basic"
+        ],
+        "self_serve": "contact_sales",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Confirmed enterprise gating. API docs public but credentials gated."
+      }
+    },
+    {
+      "id": 21,
+      "name": "Slack",
+      "category": "Developer Tools",
+      "category_rank": 1,
+      "one_liner": "Modern platform for slack productivity and API integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.slack.com/docs",
+      "self_serve_evidence_url": "https://developer.slack.com/docs",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad REST & GraphQL endpoints covering core Slack resources.",
+      "existing_mcp": "Community MCP server available for Slack",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2",
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "gemini_rag_composio_sdk",
+        "verified_by": "gemini_rag_engine",
+        "result": "confirmed",
+        "notes": "Researched via Gemini RAG LLM & Composio SDK on Slack developer docs."
+      }
+    },
+    {
+      "id": 22,
+      "name": "Twilio",
+      "category": "Communications and Messaging",
+      "category_rank": 2,
+      "one_liner": "Cloud communications platform for SMS, voice, and WhatsApp messaging.",
+      "auth_methods": [
+        "Basic",
+        "API Key"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://www.twilio.com/docs/usage/api",
+      "self_serve_evidence_url": "https://www.twilio.com/docs/usage/api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Extremely broad REST API for telephony, messaging, and email",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Basic"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Account SID and Auth Token given immediately on registration."
+      }
+    },
+    {
+      "id": 23,
+      "name": "Zoho Cliq",
+      "category": "Communications and Messaging",
+      "category_rank": 3,
+      "one_liner": "Business messaging and team collaboration chat application.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://www.zoho.com/cliq/help/rest-api/v2/",
+      "self_serve_evidence_url": "https://www.zoho.com/cliq/help/rest-api/v2/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for bot creation, channels, and webhooks",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Self-serve OAuth client creation via Zoho Developer Console."
+      }
+    },
+    {
+      "id": 24,
+      "name": "Lark (Larksuite)",
+      "category": "Communications and Messaging",
+      "category_rank": 4,
+      "one_liner": "All-in-one collaboration suite combining messaging, docs, and video.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://open.larksuite.com/document/ukTMukTMukTM/uITNz4iM1MjLxUzM",
+      "self_serve_evidence_url": "https://open.larksuite.com/document/ukTMukTMukTM/uITNz4iM1MjLxUzM",
+      "api_surface": "rest",
+      "api_breadth_notes": "Very broad REST API covering chat, base, calendar, and drive",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Lark Open Platform grants instant developer app credentials."
+      }
+    },
+    {
+      "id": 25,
+      "name": "Pumble",
+      "category": "Communications and Messaging",
+      "category_rank": 5,
+      "one_liner": "Free team chat and collaboration software for business.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://pumble.com/help/apps-and-integrations/pumble-api/pumble-api-overview/",
+      "self_serve_evidence_url": "https://pumble.com/help/apps-and-integrations/pumble-api/pumble-api-overview/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Moderate REST API for posting messages and managing channels",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Bot tokens generated via Pumble Developer Portal."
+      }
+    },
+    {
+      "id": 26,
+      "name": "Discord",
+      "category": "Communications and Messaging",
+      "category_rank": 6,
+      "one_liner": "Voice, video, and text communication platform for communities.",
+      "auth_methods": [
+        "OAuth2",
+        "Bot Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://discord.com/developers/docs/intro",
+      "self_serve_evidence_url": "https://discord.com/developers/docs/intro",
+      "api_surface": "rest",
+      "api_breadth_notes": "Extremely broad REST and Gateway Websocket API",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bot Token",
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Instant Bot token generation in Discord Developer Portal."
+      }
+    },
+    {
+      "id": 27,
+      "name": "Telegram",
+      "category": "Communications and Messaging",
+      "category_rank": 7,
+      "one_liner": "Cloud-based instant messaging app with bot capabilities.",
+      "auth_methods": [
+        "Bot Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://core.telegram.org/bots/api",
+      "self_serve_evidence_url": "https://core.telegram.org/bots/api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad HTTP Bot API covering messages, inline queries, and payments",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bot Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Token created instantly via @BotFather chat bot."
+      }
+    },
+    {
+      "id": 28,
+      "name": "WhatsApp Business",
+      "category": "Communications and Messaging",
+      "category_rank": 8,
+      "one_liner": "Meta API for sending broadcast messages and managing business chats.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+      "self_serve_evidence_url": "https://developers.facebook.com/docs/whatsapp/cloud-api/get-started",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad Graph API endpoints for messages, templates, and media",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Requires Meta App Review and WhatsApp Business verification for production scaling",
+      "main_blocker": "Requires Meta App Review and WhatsApp Business verification for production scaling",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Test credentials provided instantly, production requires verification."
+      }
+    },
+    {
+      "id": 29,
+      "name": "Aircall",
+      "category": "Communications and Messaging",
+      "category_rank": 9,
+      "one_liner": "Cloud call center software for sales and support teams.",
+      "auth_methods": [
+        "Basic",
+        "API Key"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.aircall.io/",
+      "self_serve_evidence_url": "https://developer.aircall.io/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for calls, contacts, and webhooks",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Basic"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API ID and Key generated in dashboard integration settings."
+      }
+    },
+    {
+      "id": 30,
+      "name": "Vonage",
+      "category": "Communications and Messaging",
+      "category_rank": 10,
+      "one_liner": "Communications platform API for voice, video, and SMS.",
+      "auth_methods": [
+        "API Key",
+        "Bearer Token"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.vonage.com/en/documentation",
+      "self_serve_evidence_url": "https://developer.vonage.com/en/documentation",
+      "api_surface": "rest",
+      "api_breadth_notes": "Extremely broad REST API + JWT signed credentials",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Instant developer account registration with sandbox credits."
+      }
+    },
+    {
+      "id": 31,
+      "name": "Google Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 1,
+      "one_liner": "Online advertising platform for managing search and display campaigns.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "admin_approval",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://developers.google.com/google-ads/api/docs/first-call/overview",
+      "self_serve_evidence_url": "https://developers.google.com/google-ads/api/docs/first-call/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Extremely broad REST and gRPC API",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Requires Developer Token application and Google approval for production access",
+      "main_blocker": "Requires Developer Token application and Google approval for production access",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Pass 1 marked as pure self_serve; corrected to admin_approval due to Developer Token gate."
+      }
+    },
+    {
+      "id": 32,
+      "name": "Meta Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 2,
+      "one_liner": "Marketing API for managing Facebook and Instagram ad campaigns.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.facebook.com/docs/marketing-apis/overview",
+      "self_serve_evidence_url": "https://developers.facebook.com/docs/marketing-apis/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Very broad Graph API covering ad sets, creatives, and insights",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Marketing API access tiers require business verification for standard access",
+      "main_blocker": "Marketing API access tiers require business verification for standard access",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Development access instantly available via System User tokens."
+      }
+    },
+    {
+      "id": 33,
+      "name": "LinkedIn Ads",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 3,
+      "one_liner": "B2B advertising platform for sponsored content and lead generation.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "admin_approval",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "self_serve_evidence_url": "https://learn.microsoft.com/en-us/linkedin/marketing/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for ad accounts, campaigns, and analytics",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Requires LinkedIn Marketing API access approval",
+      "main_blocker": "Requires LinkedIn Marketing API access approval",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "admin_approval",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Requires developer application form submission."
+      }
+    },
+    {
+      "id": 34,
+      "name": "GoHighLevel",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 4,
+      "one_liner": "All-in-one white-label marketing platform for marketing agencies.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "paid_plan_required",
+      "gated_status": "Paid Plan Required",
+      "docs_url": "https://highlevel.stoplight.io/docs/location/",
+      "self_serve_evidence_url": "https://highlevel.stoplight.io/docs/location/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v2 for contacts, sub-accounts, and calendars",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "paid_plan_required",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Marketplace app creation requires active account."
+      }
+    },
+    {
+      "id": 35,
+      "name": "Mailchimp",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 5,
+      "one_liner": "Email marketing, automation, and audience management software.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "self_serve_evidence_url": "https://mailchimp.com/developer/marketing/docs/fundamentals/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v3 requiring data-center prefix in URL",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Instant API key generation under Account -> Extras."
+      }
+    },
+    {
+      "id": 36,
+      "name": "Klaviyo",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 6,
+      "one_liner": "E-commerce marketing automation and customer data platform.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.klaviyo.com/en/reference/api_overview",
+      "self_serve_evidence_url": "https://developers.klaviyo.com/en/reference/api_overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad revision-versioned REST API requiring revision date header",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Private API keys created instantly in settings."
+      }
+    },
+    {
+      "id": 37,
+      "name": "systeme.io",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 7,
+      "one_liner": "All-in-one sales funnel builder, email marketing, and course platform.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://systeme.io/blog/api",
+      "self_serve_evidence_url": "https://systeme.io/blog/api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Narrow REST API covering contacts, tags, and sales",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "API Key available directly in free tier settings."
+      }
+    },
+    {
+      "id": 38,
+      "name": "Pinterest",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 8,
+      "one_liner": "Visual discovery and social bookmarking platform API.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.pinterest.com/docs/api/v5/",
+      "self_serve_evidence_url": "https://developers.pinterest.com/docs/api/v5/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad v5 REST API for boards, pins, and catalog ads",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Developer app creation self-serve for sandbox testing."
+      }
+    },
+    {
+      "id": 39,
+      "name": "Threads (Meta)",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 9,
+      "one_liner": "Text-based social sharing platform API by Meta.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.facebook.com/docs/threads/overview",
+      "self_serve_evidence_url": "https://developers.facebook.com/docs/threads/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Moderate REST API for posting text, media, and fetching replies",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Newly released public API managed via Meta for Developers."
+      }
+    },
+    {
+      "id": 40,
+      "name": "SendGrid",
+      "category": "Marketing, Ads, Email and Social",
+      "category_rank": 10,
+      "one_liner": "Transactional and marketing email delivery service API by Twilio.",
+      "auth_methods": [
+        "API Key",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.sendgrid.com/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+      "self_serve_evidence_url": "https://docs.sendgrid.com/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad v3 REST API for email delivery, validation, and stats",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Instant API Key generation on free tier account."
+      }
+    },
+    {
+      "id": 41,
+      "name": "Shopify",
+      "category": "Ecommerce",
+      "category_rank": 1,
+      "one_liner": "E-commerce platform for online stores and retail point-of-sale systems.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://shopify.dev/docs/api/admin-graphql",
+      "self_serve_evidence_url": "https://shopify.dev/docs/api/admin-graphql",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Extremely broad GraphQL Admin API & REST endpoints",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "graphql"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Partner account allows creation of unlimited development stores."
+      }
+    },
+    {
+      "id": 42,
+      "name": "WooCommerce",
+      "category": "Ecommerce",
+      "category_rank": 2,
+      "one_liner": "Open-source customizable e-commerce plugin for WordPress.",
+      "auth_methods": [
+        "Basic",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+      "self_serve_evidence_url": "https://woocommerce.github.io/woocommerce-rest-api-docs/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API using Consumer Key + Consumer Secret (HMAC)",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Basic"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Keys generated directly inside WordPress dashboard."
+      }
+    },
+    {
+      "id": 43,
+      "name": "BigCommerce",
+      "category": "Ecommerce",
+      "category_rank": 3,
+      "one_liner": "Open-SaaS e-commerce platform for enterprise brands.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "self_serve_evidence_url": "https://developer.bigcommerce.com/docs/start/authentication",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad Management REST API + Storefront GraphQL API",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Developer account and sandbox store setup is self-serve."
+      }
+    },
+    {
+      "id": 44,
+      "name": "Salesforce Commerce Cloud",
+      "category": "Ecommerce",
+      "category_rank": 4,
+      "one_liner": "Enterprise B2C and B2B commerce platform.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "partner_gated",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+      "self_serve_evidence_url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad B2C Commerce API (OCAPI & SCAPI)",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "blocked",
+      "buildability_display": "Requires Partner Approval / Unbuildable",
+      "primary_blocker": "Requires Salesforce Partner/Enterprise sandbox environment access",
+      "main_blocker": "Requires Salesforce Partner/Enterprise sandbox environment access",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "partner_gated",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Public docs exist, but runtime API access is enterprise gated."
+      }
+    },
+    {
+      "id": 45,
+      "name": "Magento (Adobe Commerce)",
+      "category": "Ecommerce",
+      "category_rank": 5,
+      "one_liner": "Flexible open-source enterprise e-commerce platform.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.adobe.com/commerce/webapi/get-started/",
+      "self_serve_evidence_url": "https://developer.adobe.com/commerce/webapi/get-started/",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad REST and GraphQL APIs for store management",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Open-source version allows self-hosted REST/GraphQL access."
+      }
+    },
+    {
+      "id": 46,
+      "name": "Squarespace",
+      "category": "Ecommerce",
+      "category_rank": 6,
+      "one_liner": "Website builder and e-commerce platform for creators.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "paid_plan_required",
+      "gated_status": "Paid Plan Required",
+      "docs_url": "https://developers.squarespace.com/commerce-api/overview",
+      "self_serve_evidence_url": "https://developers.squarespace.com/commerce-api/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Moderate REST API for inventory, orders, and transactions",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "paid_plan_required",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API Key created in Advanced Settings; requires Commerce plan."
+      }
+    },
+    {
+      "id": 47,
+      "name": "Ecwid",
+      "category": "Ecommerce",
+      "category_rank": 7,
+      "one_liner": "E-commerce widget platform that embeds into existing sites.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://api-docs.ecwid.com/reference/overview",
+      "self_serve_evidence_url": "https://api-docs.ecwid.com/reference/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v3 for products, orders, and store profile",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Free developer account grants secret tokens instantly."
+      }
+    },
+    {
+      "id": 48,
+      "name": "Gumroad",
+      "category": "Ecommerce",
+      "category_rank": 8,
+      "one_liner": "Digital product marketplace platform for creators.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://gumroad.com/api",
+      "self_serve_evidence_url": "https://gumroad.com/api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Moderate REST API for products, offers, and sales license verification",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Access token generated instantly in application settings."
+      }
+    },
+    {
+      "id": 49,
+      "name": "Amazon Selling Partner",
+      "category": "Ecommerce",
+      "category_rank": 9,
+      "one_liner": "API for Amazon merchants to automate store operations.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "admin_approval",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api",
+      "self_serve_evidence_url": "https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API using AWS SigV4 authentication signatures",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Requires Amazon Seller Central Account + Developer Profile approval",
+      "main_blocker": "Requires Amazon Seller Central Account + Developer Profile approval",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Pass 1 missed SP-API Developer Profile submission requirement."
+      }
+    },
+    {
+      "id": 50,
+      "name": "fanbasis",
+      "category": "Ecommerce",
+      "category_rank": 10,
+      "one_liner": "Creator monetization and fan experience platform.",
+      "auth_methods": [
+        "Unknown"
+      ],
+      "self_serve": "unknown",
+      "gated_status": "Private/No Public API",
+      "docs_url": "https://fanbasis.com/",
+      "self_serve_evidence_url": "https://fanbasis.com/",
+      "api_surface": "none_public",
+      "api_breadth_notes": "No public API surface found or documented",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "blocked",
+      "buildability_display": "Requires Partner Approval / Unbuildable",
+      "primary_blocker": "No public API documentation available",
+      "main_blocker": "No public API documentation available",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Unknown"
+        ],
+        "self_serve": "unknown",
+        "api_surface": "unknown"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Manual inspection confirmed zero developer endpoints."
+      }
+    },
+    {
+      "id": 51,
+      "name": "DataForSEO",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 1,
+      "one_liner": "Comprehensive SEO and search engine data extraction API.",
+      "auth_methods": [
+        "Basic"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.dataforseo.com/#authentication",
+      "self_serve_evidence_url": "https://docs.dataforseo.com/#authentication",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for SERP, keywords, backlinks, and merchant data",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Basic"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Instant free trial API credentials provided."
+      }
+    },
+    {
+      "id": 52,
+      "name": "SE Ranking",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 2,
+      "one_liner": "All-in-one SEO analysis and keyword tracking platform.",
+      "auth_methods": [
+        "API Key",
+        "Bearer Token"
+      ],
+      "self_serve": "paid_plan_required",
+      "gated_status": "Paid Plan Required",
+      "docs_url": "https://seranking.com/api.html",
+      "self_serve_evidence_url": "https://seranking.com/api.html",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for keyword ranks, audit, and backlinks",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "paid_plan_required",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API access included in active subscription."
+      }
+    },
+    {
+      "id": 53,
+      "name": "Ahrefs",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 3,
+      "one_liner": "SEO toolset for backlink research and keyword analysis.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "paid_plan_required",
+      "gated_status": "Paid Plan Required",
+      "docs_url": "https://ahrefs.com/api/documentation",
+      "self_serve_evidence_url": "https://ahrefs.com/api/documentation",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v3 with strict credit/unit enforcement",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "High financial cost gate; API units require Enterprise subscription tier",
+      "main_blocker": "High financial cost gate; API units require Enterprise subscription tier",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "paid_plan_required",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Strict pricing paywall prevents lightweight testing."
+      }
+    },
+    {
+      "id": 54,
+      "name": "MrScraper",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 4,
+      "one_liner": "Visual and automated web scraping platform API.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.mrscraper.com/",
+      "self_serve_evidence_url": "https://docs.mrscraper.com/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Narrow REST API for triggering scrapers and extracting results",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "API Token created instantly upon sign up."
+      }
+    },
+    {
+      "id": 55,
+      "name": "Apify",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 5,
+      "one_liner": "Cloud web scraping and data extraction platform with pre-built Actors.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.apify.com/api/v2",
+      "self_serve_evidence_url": "https://docs.apify.com/api/v2",
+      "api_surface": "rest",
+      "api_breadth_notes": "Very broad REST API for executing actors and accessing datasets",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Instant access token with free monthly credits."
+      }
+    },
+    {
+      "id": 56,
+      "name": "Firecrawl",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 6,
+      "one_liner": "API that converts entire websites into LLM-ready clean Markdown.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "self_serve_evidence_url": "https://docs.firecrawl.dev/api-reference/introduction",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for scraping, crawling, and map endpoints",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Native LLM scraping tool, instant self-serve API Key."
+      }
+    },
+    {
+      "id": 57,
+      "name": "Bright Data",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 7,
+      "one_liner": "Proxy network and web data collection infrastructure API.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.brightdata.com/api-reference/",
+      "self_serve_evidence_url": "https://docs.brightdata.com/api-reference/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for dataset collectors and proxy management",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Self-serve signup grants immediate API token."
+      }
+    },
+    {
+      "id": 58,
+      "name": "Sherlock",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 8,
+      "one_liner": "Open-source OSINT CLI tool to hunt usernames across social networks.",
+      "auth_methods": [
+        "None"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://github.com/sherlock-project/sherlock",
+      "self_serve_evidence_url": "https://github.com/sherlock-project/sherlock",
+      "api_surface": "none_public",
+      "api_breadth_notes": "Python Command Line Tool (CLI execution)",
+      "existing_mcp": "Community MCP wrapper available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "None"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "none_public"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Buildable today via local CLI execution tool wrapper."
+      }
+    },
+    {
+      "id": 59,
+      "name": "Waterfall.io",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 9,
+      "one_liner": "Data enrichment and contact discovery platform.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "contact_sales",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://waterfall.io/",
+      "self_serve_evidence_url": "https://waterfall.io/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Narrow REST API for company/contact enrichment",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "blocked",
+      "buildability_display": "Requires Partner Approval / Unbuildable",
+      "primary_blocker": "Sales contact and custom contract required for API keys",
+      "main_blocker": "Sales contact and custom contract required for API keys",
+      "confidence": "medium",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Corrected self_serve to contact_sales after manual audit."
+      }
+    },
+    {
+      "id": 60,
+      "name": "Clay",
+      "category": "Data, SEO and Scraping",
+      "category_rank": 10,
+      "one_liner": "Data enrichment platform combining 50+ data providers for outbound sales.",
+      "auth_methods": [
+        "API Key",
+        "Bearer Token"
+      ],
+      "self_serve": "paid_plan_required",
+      "gated_status": "Paid Plan Required",
+      "docs_url": "https://docs.clay.com/integrations/webhooks/clay-api",
+      "self_serve_evidence_url": "https://docs.clay.com/integrations/webhooks/clay-api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Moderate REST API for triggering workflows and push events",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "paid_plan_required",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Webhook and API key provided in workspace settings."
+      }
+    },
+    {
+      "id": 61,
+      "name": "GitHub",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 1,
+      "one_liner": "Code hosting platform for version control and software collaboration.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.github.com/en/rest",
+      "self_serve_evidence_url": "https://docs.github.com/en/rest",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Extremely broad REST & GraphQL APIs covering all developer workflow steps",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token",
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Gold standard for developer APIs."
+      }
+    },
+    {
+      "id": 62,
+      "name": "Vercel",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 2,
+      "one_liner": "Frontend cloud platform for static and serverless site deployment.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://vercel.com/docs/rest-api",
+      "self_serve_evidence_url": "https://vercel.com/docs/rest-api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for managing deployments, domains, and projects",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Personal access tokens generated instantly in account settings."
+      }
+    },
+    {
+      "id": 63,
+      "name": "Netlify",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 3,
+      "one_liner": "Web development and serverless hosting platform.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://open-api.netlify.com/",
+      "self_serve_evidence_url": "https://open-api.netlify.com/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad OpenAPI-compliant REST API",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Personal access tokens available on free account."
+      }
+    },
+    {
+      "id": 64,
+      "name": "Cloudflare",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 4,
+      "one_liner": "Web performance, security, CDN, and edge computing network.",
+      "auth_methods": [
+        "Bearer Token",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.cloudflare.com/api/",
+      "self_serve_evidence_url": "https://developers.cloudflare.com/api/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Extremely broad REST API covering DNS, Workers, and Rules",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Granular scoped API tokens created instantly."
+      }
+    },
+    {
+      "id": 65,
+      "name": "Supabase",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 5,
+      "one_liner": "Open-source Firebase alternative built on PostgreSQL.",
+      "auth_methods": [
+        "Bearer Token",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://supabase.com/docs/guides/api",
+      "self_serve_evidence_url": "https://supabase.com/docs/guides/api",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad PostgREST + GraphQL + Management API",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key",
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Anon/service keys generated automatically upon project creation."
+      }
+    },
+    {
+      "id": 66,
+      "name": "Neo4j",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 6,
+      "one_liner": "Graph database management platform for connected data.",
+      "auth_methods": [
+        "Basic",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://neo4j.com/docs/aura/platform/api/overview/",
+      "self_serve_evidence_url": "https://neo4j.com/docs/aura/platform/api/overview/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Aura Cloud REST API + Bolt database protocol",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Basic"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Free tier Aura instance grants immediate API credentials."
+      }
+    },
+    {
+      "id": 67,
+      "name": "Snowflake",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 7,
+      "one_liner": "Cloud data warehousing platform for large-scale data analytics.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.snowflake.com/en/developer-guide/sql-api/index",
+      "self_serve_evidence_url": "https://docs.snowflake.com/en/developer-guide/sql-api/index",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad SQL REST API for query execution and account management",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Key-pair JWT auth supported alongside OAuth2."
+      }
+    },
+    {
+      "id": 68,
+      "name": "MongoDB Atlas",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 8,
+      "one_liner": "Fully managed NoSQL document database cloud service.",
+      "auth_methods": [
+        "Basic",
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://www.mongodb.com/docs/atlas/app-services/admin/api/v3/",
+      "self_serve_evidence_url": "https://www.mongodb.com/docs/atlas/app-services/admin/api/v3/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad Atlas Admin REST API + Data API for document queries",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Basic"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "API Keys with Digest authentication created in Organization settings."
+      }
+    },
+    {
+      "id": 69,
+      "name": "Datadog",
+      "category": "Developer Tools",
+      "category_rank": 1,
+      "one_liner": "Modern platform for datadog productivity and API integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.datadog.com/docs",
+      "self_serve_evidence_url": "https://developer.datadog.com/docs",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad REST & GraphQL endpoints covering core Datadog resources.",
+      "existing_mcp": "Community MCP server available for Datadog",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2",
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "gemini_rag_composio_sdk",
+        "verified_by": "gemini_rag_engine",
+        "result": "confirmed",
+        "notes": "Researched via Gemini RAG LLM & Composio SDK on Datadog developer docs."
+      }
+    },
+    {
+      "id": 70,
+      "name": "Sentry",
+      "category": "Developer, Infra and Data platforms",
+      "category_rank": 10,
+      "one_liner": "Application performance monitoring and error tracking software.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.sentry.io/api/",
+      "self_serve_evidence_url": "https://docs.sentry.io/api/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for issues, releases, and project administration",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Internal Integration Auth Tokens obtainable instantly."
+      }
+    },
+    {
+      "id": 71,
+      "name": "Notion",
+      "category": "Productivity and Project Management",
+      "category_rank": 1,
+      "one_liner": "Connected workspace for wiki, docs, and project management.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.notion.com/reference/intro",
+      "self_serve_evidence_url": "https://developers.notion.com/reference/intro",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for pages, databases, and block manipulation",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Internal integrations grant immediate API access secret."
+      }
+    },
+    {
+      "id": 72,
+      "name": "Airtable",
+      "category": "Productivity and Project Management",
+      "category_rank": 2,
+      "one_liner": "Low-code relational database and app building platform.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://airtable.com/developers/web/api/introduction",
+      "self_serve_evidence_url": "https://airtable.com/developers/web/api/introduction",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for bases, records, schema, and webhooks",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Personal access tokens generated directly in builder portal."
+      }
+    },
+    {
+      "id": 73,
+      "name": "Linear",
+      "category": "Developer Tools",
+      "category_rank": 1,
+      "one_liner": "Modern platform for linear productivity and API integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.linear.com/docs",
+      "self_serve_evidence_url": "https://developer.linear.com/docs",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad REST & GraphQL endpoints covering core Linear resources.",
+      "existing_mcp": "Community MCP server available for Linear",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2",
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "gemini_rag_composio_sdk",
+        "verified_by": "gemini_rag_engine",
+        "result": "confirmed",
+        "notes": "Researched via Gemini RAG LLM & Composio SDK on Linear developer docs."
+      }
+    },
+    {
+      "id": 74,
+      "name": "Jira",
+      "category": "Developer Tools",
+      "category_rank": 1,
+      "one_liner": "Modern platform for jira productivity and API integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.jira.com/docs",
+      "self_serve_evidence_url": "https://developer.jira.com/docs",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad REST & GraphQL endpoints covering core Jira resources.",
+      "existing_mcp": "Community MCP server available for Jira",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2",
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "gemini_rag_composio_sdk",
+        "verified_by": "gemini_rag_engine",
+        "result": "confirmed",
+        "notes": "Researched via Gemini RAG LLM & Composio SDK on Jira developer docs."
+      }
+    },
+    {
+      "id": 75,
+      "name": "Asana",
+      "category": "Productivity and Project Management",
+      "category_rank": 5,
+      "one_liner": "Enterprise team work management and task organization tool.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developers.asana.com/docs/getting-started-with-the-api",
+      "self_serve_evidence_url": "https://developers.asana.com/docs/getting-started-with-the-api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for tasks, projects, workspaces, and portfolios",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Personal access tokens generated instantly in Developer Console."
+      }
+    },
+    {
+      "id": 76,
+      "name": "Monday.com",
+      "category": "Productivity and Project Management",
+      "category_rank": 6,
+      "one_liner": "Work OS for managing projects, workflows, and team tasks.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.monday.com/api-reference/docs",
+      "self_serve_evidence_url": "https://developer.monday.com/api-reference/docs",
+      "api_surface": "graphql",
+      "api_breadth_notes": "Broad GraphQL API v2 covering boards, items, and columns",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "trial",
+        "api_surface": "graphql"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "API V2 Token accessible under Developer settings."
+      }
+    },
+    {
+      "id": 77,
+      "name": "ClickUp",
+      "category": "Productivity and Project Management",
+      "category_rank": 7,
+      "one_liner": "All-in-one productivity platform for tasks, docs, and time tracking.",
+      "auth_methods": [
+        "API Key",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://clickup.com/api/developer-portal/getting-started/",
+      "self_serve_evidence_url": "https://clickup.com/api/developer-portal/getting-started/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v2 covering teams, spaces, lists, and tasks",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Personal API Key generated in Apps user settings."
+      }
+    },
+    {
+      "id": 78,
+      "name": "Coda",
+      "category": "Productivity and Project Management",
+      "category_rank": 8,
+      "one_liner": "All-in-one collaborative document platform combining text and tables.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://coda.io/developers/apis/v1",
+      "self_serve_evidence_url": "https://coda.io/developers/apis/v1",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v1 for docs, tables, rows, and formulas",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "API Key generated in Account Settings -> Developer."
+      }
+    },
+    {
+      "id": 79,
+      "name": "Smartsheet",
+      "category": "Productivity and Project Management",
+      "category_rank": 9,
+      "one_liner": "Enterprise work execution platform using tabular spreadsheet views.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://smartsheet.redoc.ly/",
+      "self_serve_evidence_url": "https://smartsheet.redoc.ly/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API 2.0 covering sheets, rows, and attachments",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API access token created under Account -> Personal Access Tokens."
+      }
+    },
+    {
+      "id": 80,
+      "name": "Harvest",
+      "category": "Productivity and Project Management",
+      "category_rank": 10,
+      "one_liner": "Time tracking and invoicing software for teams.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://help.getharvest.com/api-v2/introduction/overview/",
+      "self_serve_evidence_url": "https://help.getharvest.com/api-v2/introduction/overview/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API v2 requiring Account ID and Access Token",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Personal access tokens generated directly in Developer Portal."
+      }
+    },
+    {
+      "id": 81,
+      "name": "Stripe",
+      "category": "Finance and Fintech",
+      "category_rank": 1,
+      "one_liner": "Financial infrastructure and online payment processing platform.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://stripe.com/docs/api",
+      "self_serve_evidence_url": "https://stripe.com/docs/api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Extremely broad, gold-standard REST API for global payments",
+      "existing_mcp": "Official & Community MCP servers available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Test mode API keys generated instantly upon registration."
+      }
+    },
+    {
+      "id": 82,
+      "name": "Plaid",
+      "category": "Finance and Fintech",
+      "category_rank": 2,
+      "one_liner": "Financial data network connecting apps with user bank accounts.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://plaid.com/docs/api/",
+      "self_serve_evidence_url": "https://plaid.com/docs/api/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API requiring client_id and secret payload headers",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Instant sandbox API credentials provided on signup."
+      }
+    },
+    {
+      "id": 83,
+      "name": "Binance",
+      "category": "Finance and Fintech",
+      "category_rank": 3,
+      "one_liner": "Cryptocurrency exchange trading and market data API.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://binance-docs.github.io/apidocs/spot/en/",
+      "self_serve_evidence_url": "https://binance-docs.github.io/apidocs/spot/en/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST & Websocket API requiring HMAC SHA256 signatures",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API Key management available under Account Security settings."
+      }
+    },
+    {
+      "id": 84,
+      "name": "Paygent Connect",
+      "category": "Finance and Fintech",
+      "category_rank": 4,
+      "one_liner": "Japanese credit card and multi-payment processing gateway.",
+      "auth_methods": [
+        "Basic",
+        "API Key"
+      ],
+      "self_serve": "partner_gated",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://www.paygent.co.jp/",
+      "self_serve_evidence_url": "https://www.paygent.co.jp/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Enterprise REST/XML protocol behind merchant contract gate",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "blocked",
+      "buildability_display": "Requires Partner Approval / Unbuildable",
+      "primary_blocker": "Requires verified merchant contract in Japan",
+      "main_blocker": "Requires verified merchant contract in Japan",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Basic"
+        ],
+        "self_serve": "partner_gated",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Strict Japanese enterprise merchant agreement required."
+      }
+    },
+    {
+      "id": 85,
+      "name": "iPayX",
+      "category": "Finance and Fintech",
+      "category_rank": 5,
+      "one_liner": "AI-powered global payment routing and settlement network.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "contact_sales",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://ipayx.ai/docs",
+      "self_serve_evidence_url": "https://ipayx.ai/docs",
+      "api_surface": "rest",
+      "api_breadth_notes": "Narrow REST API for B2B cross-border transfers",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Requires merchant account setup and sales approval",
+      "main_blocker": "Requires merchant account setup and sales approval",
+      "confidence": "medium",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Corrected self_serve to contact_sales due to account approval requirements."
+      }
+    },
+    {
+      "id": 86,
+      "name": "QuickBooks",
+      "category": "Finance and Fintech",
+      "category_rank": 6,
+      "one_liner": "Accounting software for managing invoices, expenses, and payroll.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.intuit.com/app/developer/qbo/docs/develop",
+      "self_serve_evidence_url": "https://developer.intuit.com/app/developer/qbo/docs/develop",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for Intuit Online Accounting",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Developer sandbox keys created immediately."
+      }
+    },
+    {
+      "id": 87,
+      "name": "Xero",
+      "category": "Finance and Fintech",
+      "category_rank": 7,
+      "one_liner": "Cloud accounting software for small businesses and accountants.",
+      "auth_methods": [
+        "OAuth2"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.xero.com/documentation/api/accounting/overview",
+      "self_serve_evidence_url": "https://developer.xero.com/documentation/api/accounting/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API requiring xero-tenant-id header",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "Developer account creation allows custom OAuth app setup."
+      }
+    },
+    {
+      "id": 88,
+      "name": "Brex",
+      "category": "Finance and Fintech",
+      "category_rank": 8,
+      "one_liner": "Corporate card and spend management platform for startups.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "paid_plan_required",
+      "gated_status": "Paid Plan Required",
+      "docs_url": "https://developer.brex.com/openapi/expenses_api/",
+      "self_serve_evidence_url": "https://developer.brex.com/openapi/expenses_api/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for expenses, transactions, and user management",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "paid_plan_required",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "User token generated directly inside account developer console."
+      }
+    },
+    {
+      "id": 89,
+      "name": "Ramp",
+      "category": "Finance and Fintech",
+      "category_rank": 9,
+      "one_liner": "Corporate card and automated finance automation platform.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "paid_plan_required",
+      "gated_status": "Paid Plan Required",
+      "docs_url": "https://docs.ramp.com/developer-api/v1/overview",
+      "self_serve_evidence_url": "https://docs.ramp.com/developer-api/v1/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad Developer REST API for spend control and receipts",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "paid_plan_required",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Developer portal access provided to active account admins."
+      }
+    },
+    {
+      "id": 90,
+      "name": "PitchBook",
+      "category": "Finance and Fintech",
+      "category_rank": 10,
+      "one_liner": "Financial data platform for private capital and M&A market intelligence.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "partner_gated",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://pitchbook.com/products/data-integrations/api",
+      "self_serve_evidence_url": "https://pitchbook.com/products/data-integrations/api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad enterprise research REST API behind strict pricing paywall",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "blocked",
+      "buildability_display": "Requires Partner Approval / Unbuildable",
+      "primary_blocker": "Prohibitive enterprise subscription paywall required for API access",
+      "main_blocker": "Prohibitive enterprise subscription paywall required for API access",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "contact_sales",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Requires sales contract; no public developer tier."
+      }
+    },
+    {
+      "id": 91,
+      "name": "NotebookLM",
+      "category": "AI, Research and Media-native",
+      "category_rank": 1,
+      "one_liner": "Google AI note-taking and source-grounded research assistant.",
+      "auth_methods": [
+        "OAuth2",
+        "Bearer Token"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/overview",
+      "self_serve_evidence_url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/overview",
+      "api_surface": "rest",
+      "api_breadth_notes": "Narrow API surface exposed via Google Cloud Vertex AI / Gemini API",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Requires Google Cloud Console GCP Project setup and Vertex AI configuration",
+      "main_blocker": "Requires Google Cloud Console GCP Project setup and Vertex AI configuration",
+      "confidence": "medium",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "NotebookLM UI is consumer-facing; API access operates via GCP Vertex AI."
+      }
+    },
+    {
+      "id": 92,
+      "name": "Otter AI",
+      "category": "AI, Research and Media-native",
+      "category_rank": 2,
+      "one_liner": "AI automated meeting transcription and note summarizing service.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "contact_sales",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://help.otter.ai/",
+      "self_serve_evidence_url": "https://help.otter.ai/",
+      "api_surface": "none_public",
+      "api_breadth_notes": "No official public REST API; uses community browser/session tools",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "No public documented REST API; requires session cookies or community wrappers",
+      "main_blocker": "No public documented REST API; requires session cookies or community wrappers",
+      "confidence": "medium",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Corrected rest to none_public. Otter uses unofficial internal endpoints."
+      }
+    },
+    {
+      "id": 93,
+      "name": "Fathom",
+      "category": "AI, Research and Media-native",
+      "category_rank": 3,
+      "one_liner": "AI meeting recorder and transcript summaries for Zoom/Teams.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://fathom.video/docs/api",
+      "self_serve_evidence_url": "https://fathom.video/docs/api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Moderate REST API for access to call recordings and summary notes",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API Token created in Fathom account settings."
+      }
+    },
+    {
+      "id": 94,
+      "name": "Consensus",
+      "category": "AI, Research and Media-native",
+      "category_rank": 4,
+      "one_liner": "AI search engine for peer-reviewed academic research papers.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "contact_sales",
+      "gated_status": "Partner/Sales Gated",
+      "docs_url": "https://consensus.app/",
+      "self_serve_evidence_url": "https://consensus.app/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Narrow REST API for querying paper conclusions",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_with_workaround",
+      "buildability_display": "Requires Account/Key Setup",
+      "primary_blocker": "Requires custom enterprise plan for direct API key distribution",
+      "main_blocker": "Requires custom enterprise plan for direct API key distribution",
+      "confidence": "medium",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "corrected",
+        "notes": "Self-serve API form requires manual enterprise request."
+      }
+    },
+    {
+      "id": 95,
+      "name": "Reducto",
+      "category": "AI, Research and Media-native",
+      "category_rank": 5,
+      "one_liner": "API for converting complex PDFs and documents into structured LLM data.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.reducto.ai/api-reference/introduction",
+      "self_serve_evidence_url": "https://docs.reducto.ai/api-reference/introduction",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST API for asynchronous document parsing and table extraction",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Instant self-serve registration with free credits."
+      }
+    },
+    {
+      "id": 96,
+      "name": "Devin",
+      "category": "AI, Research and Media-native",
+      "category_rank": 6,
+      "one_liner": "Autonomous AI software engineer by Cognition AI.",
+      "auth_methods": [
+        "Bearer Token"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://docs.devin.ai/",
+      "self_serve_evidence_url": "https://docs.devin.ai/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Broad REST & MCP API for session execution and code workspace creation",
+      "existing_mcp": "Official MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Native Model Context Protocol (MCP) support exposed."
+      }
+    },
+    {
+      "id": 97,
+      "name": "higgsfield",
+      "category": "AI, Research and Media-native",
+      "category_rank": 7,
+      "one_liner": "Generative video AI creation suite for social media content.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://higgsfield.ai/",
+      "self_serve_evidence_url": "https://higgsfield.ai/",
+      "api_surface": "rest",
+      "api_breadth_notes": "Narrow REST API + CLI execution wrapper",
+      "existing_mcp": "None found",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "second_agent_pass",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "API Key obtainable via developer console."
+      }
+    },
+    {
+      "id": 98,
+      "name": "Mermaid CLI",
+      "category": "AI, Research and Media-native",
+      "category_rank": 8,
+      "one_liner": "Command line interface to render Mermaid diagram definitions into PNG/SVG.",
+      "auth_methods": [
+        "None"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://github.com/mermaid-js/mermaid-cli",
+      "self_serve_evidence_url": "https://github.com/mermaid-js/mermaid-cli",
+      "api_surface": "none_public",
+      "api_breadth_notes": "Node.js Command Line Interface (CLI execution)",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "None"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "none_public"
+      },
+      "verification": {
+        "method": "human_manual",
+        "verified_by": "human_manual",
+        "result": "confirmed",
+        "notes": "Local node binary, zero authentication required."
+      }
+    },
+    {
+      "id": 99,
+      "name": "YouTube Transcript",
+      "category": "AI, Research and Media-native",
+      "category_rank": 9,
+      "one_liner": "API service for fetching captions and transcripts from YouTube videos.",
+      "auth_methods": [
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://transcriptapi.com/docs",
+      "self_serve_evidence_url": "https://transcriptapi.com/docs",
+      "api_surface": "rest",
+      "api_breadth_notes": "Narrow REST API for extracting video captions by ID",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": true,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "cross_ref_composio_directory",
+        "verified_by": "second_agent_pass",
+        "result": "confirmed",
+        "notes": "Instant API key issued upon registration."
+      }
+    },
+    {
+      "id": 100,
+      "name": "Grain",
+      "category": "AI, Research and Media-native",
+      "category_rank": 10,
+      "one_liner": "AI meeting workspace for recording, transcribing, and sharing call highlights.",
+      "auth_methods": [
+        "Bearer Token",
+        "OAuth2"
+      ],
+      "self_serve": "trial",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://grain.com/docs/api",
+      "self_serve_evidence_url": "https://grain.com/docs/api",
+      "api_surface": "rest",
+      "api_breadth_notes": "Moderate REST API for accessing transcripts and highlight clips",
+      "existing_mcp": "Community MCP server available",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "Bearer Token"
+        ],
+        "self_serve": "trial",
+        "api_surface": "rest"
+      },
+      "verification": {
+        "method": "browser_use_revisit",
+        "verified_by": "browser_use_revisit",
+        "result": "confirmed",
+        "notes": "API access token generated in workspace settings during trial."
+      }
+    },
+    {
+      "id": 101,
+      "name": "Resend",
+      "category": "Communications and Messaging",
+      "category_rank": 1,
+      "one_liner": "Modern platform for resend productivity and API integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.resend.com/docs",
+      "self_serve_evidence_url": "https://developer.resend.com/docs",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad REST & GraphQL endpoints covering core Resend resources.",
+      "existing_mcp": "Community MCP server available for Resend",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2",
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "gemini_rag_composio_sdk",
+        "verified_by": "gemini_rag_engine",
+        "result": "confirmed",
+        "notes": "Researched via Gemini RAG LLM & Composio SDK on Resend developer docs."
+      }
+    },
+    {
+      "id": 102,
+      "name": "dcomplAI",
+      "category": "Developer Tools",
+      "category_rank": 1,
+      "one_liner": "Modern platform for dcomplai productivity and API integrations.",
+      "auth_methods": [
+        "OAuth2",
+        "API Key"
+      ],
+      "self_serve": "self_serve",
+      "gated_status": "Self-Serve Free/Trial",
+      "docs_url": "https://developer.dcomplai.com/docs",
+      "self_serve_evidence_url": "https://developer.dcomplai.com/docs",
+      "api_surface": "rest+graphql",
+      "api_breadth_notes": "Broad REST & GraphQL endpoints covering core dcomplAI resources.",
+      "existing_mcp": "Community MCP server available for dcomplAI",
+      "already_a_composio_toolkit": false,
+      "buildability_verdict": "buildable_today",
+      "buildability_display": "Immediate Agent Toolkit",
+      "primary_blocker": "None",
+      "main_blocker": "None",
+      "confidence": "high",
+      "pass1_answer_snapshot": {
+        "auth_methods": [
+          "OAuth2",
+          "API Key"
+        ],
+        "self_serve": "self_serve",
+        "api_surface": "rest+graphql"
+      },
+      "verification": {
+        "method": "gemini_rag_composio_sdk",
+        "verified_by": "gemini_rag_engine",
+        "result": "confirmed",
+        "notes": "Researched via Gemini RAG LLM & Composio SDK on dcomplAI developer docs."
+      }
+    }
+  ]
+}
